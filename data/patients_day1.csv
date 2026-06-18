@@ -1,0 +1,4 @@
+patient_id,name,city,phone,insurance_provider,blood_group
+P101,Ravi,Hyderabad,9876543210,Apollo Insurance,O+
+P102,Anu,Chennai,9876543222,Star Health,A+
+P103,John,Mumbai,9876543233,HDFC Ergo,B+

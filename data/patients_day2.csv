@@ -1,0 +1,4 @@
+patient_id,name,city,phone,insurance_provider,blood_group
+P101,Ravi,Bangalore,9876543210,Apollo Insurance,O+
+P102,Anu,Chennai,9999999999,Niva Bupa,A+
+P104,David,Pune,9876543255,Star Health,AB+
